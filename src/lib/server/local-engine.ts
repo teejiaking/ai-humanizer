@@ -75,8 +75,9 @@ interface CompiledRule {
 }
 
 const APOS = "['’]";
+/** Words that can follow "leverage" when it's a verb ("leverage the data"), not a noun ("financial leverage"). */
 const DETERMINER =
-  "the|a|an|our|their|its|this|these|those|your|his|her|my|existing|new|modern|advanced|data|technology|tools|ai|every|each|all|both|such|that|any|some|more|machine|digital|social|local";
+  "the|a|an|our|their|its|this|these|those|your|his|her|my|existing|new|modern|advanced|data|technology|tools|ai|every|each|all|both|such|that|any|some|more|machine|digital|social|local|solid|strong|powerful|smart|automated|real-time|cloud|open-source";
 
 const RULES: readonly PhraseRule[] = [
   // Filler that adds nothing.
